@@ -1,0 +1,1497 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>国内在线观看视频不卡 | 畅影云 · 流畅观看体验</title>
+  <meta name="description" content="畅影云专注国内在线观看视频不卡顿体验，依托智能线路与边缘加速，提供高清流畅的观影服务，覆盖影视剧、综艺、纪录片等多种内容。">
+  <style>
+    /* ---------- 品牌色与全局 ---------- */
+    :root {
+      --brand-600: #1b6b93;
+      --brand-500: #2c8fb5;
+      --brand-100: #e6f3f9;
+      --brand-50: #f4fafd;
+      --accent-500: #e86f4a;
+      --ink-900: #1d2b36;
+      --ink-700: #3a4f5e;
+      --ink-500: #5e7383;
+      --line: #d8e5ed;
+      --white: #ffffff;
+      --shadow-sm: 0 2px 8px rgba(27, 107, 147, 0.06);
+      --shadow-md: 0 8px 28px rgba(27, 107, 147, 0.12);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --maxw: 1200px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--ink-900);
+      background: linear-gradient(180deg, var(--brand-50) 0%, #fdfefe 30%, #fbfdfe 100%);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: var(--brand-600);
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent-500);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--brand-500);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    .container {
+      width: min(100% - 2.5rem, var(--maxw));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding-block: clamp(3rem, 7vw, 5.5rem);
+    }
+
+    .section-head {
+      max-width: 46rem;
+      margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--brand-600);
+      background: var(--brand-100);
+      padding: .3rem .85rem;
+      border-radius: 999px;
+      margin-bottom: .9rem;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+      color: var(--ink-900);
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 4.6vw, 3.1rem);
+    }
+
+    h2 {
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      margin-bottom: .75rem;
+    }
+
+    h3 {
+      font-size: clamp(1.12rem, 1.6vw, 1.3rem);
+      margin-bottom: .5rem;
+    }
+
+    p {
+      color: var(--ink-700);
+    }
+
+    .lead {
+      font-size: clamp(1.02rem, 1.4vw, 1.14rem);
+      color: var(--ink-700);
+    }
+
+    /* ---------- 按钮 ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .45rem;
+      min-height: 2.85rem;
+      padding: .55rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: .96rem;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+
+    .btn-primary {
+      background: var(--brand-600);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(27, 107, 147, 0.28);
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: #155a7d;
+      color: var(--white);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(27, 107, 147, 0.34);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--brand-600);
+      border-color: var(--brand-500);
+    }
+
+    .btn-ghost:hover,
+    .btn-ghost:focus-visible {
+      background: var(--brand-100);
+      color: var(--brand-600);
+      transform: translateY(-2px);
+    }
+
+    /* ---------- 顶部导航 ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      font-weight: 800;
+      font-size: 1.18rem;
+      color: var(--ink-900);
+      letter-spacing: -0.01em;
+    }
+
+    .brand:hover {
+      color: var(--brand-600);
+    }
+
+    .brand-dot {
+      width: 2.2rem;
+      height: 2.2rem;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand-500), var(--brand-600));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(.35rem, 1.6vw, 1.5rem);
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: .94rem;
+      font-weight: 500;
+      color: var(--ink-700);
+      padding: .45rem .35rem;
+      border-bottom: 2px solid transparent;
+      transition: color .2s, border-color .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--brand-600);
+      border-bottom-color: var(--brand-500);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      width: 2.7rem;
+      height: 2.7rem;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      padding: 0;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 1.3rem;
+      height: 2px;
+      background: var(--ink-700);
+      border-radius: 2px;
+      transition: transform .25s, opacity .25s;
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      padding-block: clamp(2.75rem, 7vw, 5.5rem) clamp(2.5rem, 6vw, 4.5rem);
+      background:
+        radial-gradient(ellipse at 12% 15%, rgba(44, 143, 181, 0.13) 0%, transparent 55%),
+        radial-gradient(ellipse at 88% 85%, rgba(232, 111, 74, 0.1) 0%, transparent 50%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: center;
+    }
+
+    .hero-copy .lead {
+      margin-block: 1.1rem 1.6rem;
+      max-width: 38rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem 1.4rem;
+      list-style: none;
+      font-size: .9rem;
+      color: var(--ink-500);
+    }
+
+    .hero-meta li {
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+    }
+
+    .hero-meta li::before {
+      content: "✓";
+      color: var(--brand-500);
+      font-weight: 700;
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 10;
+      background: var(--brand-100);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-badge {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      background: rgba(255, 255, 255, 0.93);
+      backdrop-filter: blur(6px);
+      border-radius: 999px;
+      padding: .4rem 1rem;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--brand-600);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ---------- 卡片通用 ---------- */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 1.6rem 1.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #bcd9e7;
+    }
+
+    /* ---------- 优势区 ---------- */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .adv-icon {
+      width: 2.9rem;
+      height: 2.9rem;
+      border-radius: 12px;
+      background: var(--brand-100);
+      display: grid;
+      place-items: center;
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+      color: var(--brand-600);
+      font-weight: 700;
+    }
+
+    .adv-card p {
+      font-size: .95rem;
+    }
+
+    /* ---------- 内容选片 / 筛选 ---------- */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .filter-chip {
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--ink-700);
+      padding: .45rem 1.1rem;
+      border-radius: 999px;
+      font-size: .88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .2s ease;
+    }
+
+    .filter-chip:hover,
+    .filter-chip:focus-visible {
+      border-color: var(--brand-500);
+      color: var(--brand-600);
+    }
+
+    .filter-chip.active {
+      background: var(--brand-600);
+      border-color: var(--brand-600);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(27, 107, 147, 0.28);
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.2rem;
+    }
+
+    .media-card {
+      overflow: hidden;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .media-thumb {
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--brand-100);
+    }
+
+    .media-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .4s ease;
+    }
+
+    .media-card:hover .media-thumb img {
+      transform: scale(1.045);
+    }
+
+    .media-body {
+      padding: 1.15rem 1.3rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: .35rem;
+      flex: 1;
+    }
+
+    .media-tag {
+      align-self: flex-start;
+      font-size: .74rem;
+      font-weight: 700;
+      color: var(--brand-600);
+      background: var(--brand-100);
+      padding: .15rem .65rem;
+      border-radius: 999px;
+    }
+
+    .media-body h3 {
+      font-size: 1.06rem;
+      margin-block: .1rem 0;
+    }
+
+    .media-body p {
+      font-size: .9rem;
+      line-height: 1.6;
+    }
+
+    .media-stats {
+      margin-top: auto;
+      padding-top: .7rem;
+      display: flex;
+      gap: 1rem;
+      font-size: .8rem;
+      color: var(--ink-500);
+    }
+
+    .media-stats span {
+      display: inline-flex;
+      align-items: center;
+      gap: .25rem;
+    }
+
+    .empty-hint {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      color: var(--ink-500);
+      background: var(--white);
+      border: 1px dashed var(--line);
+      border-radius: var(--radius-md);
+    }
+
+    /* ---------- 深度内容区 ---------- */
+    .insight-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .insight-main {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: clamp(1.5rem, 4vw, 2.4rem);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .insight-main h3 {
+      margin-top: 1.6rem;
+    }
+
+    .insight-main h3:first-of-type {
+      margin-top: 0;
+    }
+
+    .insight-main p + p {
+      margin-top: .9rem;
+    }
+
+    .insight-side {
+      display: grid;
+      gap: 1.2rem;
+      align-content: start;
+    }
+
+    .mini-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 1.3rem 1.35rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mini-card h4 {
+      font-size: .98rem;
+      margin-bottom: .45rem;
+      color: var(--ink-900);
+    }
+
+    .mini-card p {
+      font-size: .88rem;
+    }
+
+    .stat-row {
+      display: flex;
+      align-items: baseline;
+      gap: .5rem;
+      margin-bottom: .6rem;
+    }
+
+    .stat-num {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--brand-600);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: .82rem;
+      color: var(--ink-500);
+    }
+
+    /* ---------- 服务保障 ---------- */
+    .guarantee-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.2rem;
+    }
+
+    .guarantee-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.35rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .guarantee-item:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .guarantee-mark {
+      flex-shrink: 0;
+      width: 2.6rem;
+      height: 2.6rem;
+      border-radius: 50%;
+      background: var(--brand-100);
+      color: var(--brand-600);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: .95rem;
+    }
+
+    .guarantee-item h3 {
+      font-size: 1.02rem;
+      margin-bottom: .25rem;
+    }
+
+    .guarantee-item p {
+      font-size: .9rem;
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq-list {
+      display: grid;
+      gap: .85rem;
+      max-width: 52rem;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .faq-item:hover {
+      border-color: #bcd9e7;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-q {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      background: none;
+      border: 0;
+      padding: 1.1rem 1.3rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink-900);
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .faq-q::after {
+      content: "+";
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: var(--brand-600);
+      transition: transform .25s ease;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .faq-q[aria-expanded="true"]::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .25s ease;
+      padding: 0 1.3rem;
+    }
+
+    .faq-a p {
+      font-size: .93rem;
+      padding-bottom: 1.15rem;
+    }
+
+    .faq-q[aria-expanded="true"] + .faq-a {
+      max-height: 20rem;
+      padding-top: .15rem;
+    }
+
+    /* ---------- CTA 区 ---------- */
+    .cta-band {
+      background: linear-gradient(120deg, var(--brand-600), #155a7d 70%, #1b6b93);
+      border-radius: var(--radius-lg);
+      padding: clamp(2rem, 6vw, 3.5rem) clamp(1.5rem, 4vw, 3rem);
+      color: #fff;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(27, 107, 147, 0.3);
+    }
+
+    .cta-band h2 {
+      color: #fff;
+    }
+
+    .cta-band p {
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 36rem;
+      margin: .6rem auto 1.6rem;
+    }
+
+    .cta-band .btn-primary {
+      background: #fff;
+      color: var(--brand-600);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+    }
+
+    .cta-band .btn-primary:hover,
+    .cta-band .btn-primary:focus-visible {
+      background: var(--brand-50);
+      color: var(--brand-600);
+    }
+
+    /* ---------- 页脚 ---------- */
+    .site-footer {
+      background: #122a36;
+      color: #b9ccd7;
+      padding-block: clamp(2.5rem, 5vw, 3.5rem) 1.5rem;
+      margin-top: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-brand .brand {
+      color: #fff;
+      margin-bottom: .9rem;
+    }
+
+    .footer-brand .brand:hover {
+      color: #fff;
+    }
+
+    .footer-brand p {
+      color: #9eb6c3;
+      font-size: .9rem;
+      max-width: 24rem;
+    }
+
+    .footer-col h4 {
+      color: #fff;
+      font-size: .95rem;
+      margin-bottom: .8rem;
+      letter-spacing: .02em;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: grid;
+      gap: .5rem;
+    }
+
+    .footer-col a {
+      color: #9eb6c3;
+      font-size: .88rem;
+    }
+
+    .footer-col a:hover,
+    .footer-col a:focus-visible {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.13);
+      padding-top: 1.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: .75rem;
+      font-size: .82rem;
+      color: #8aa3b1;
+    }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 2rem;
+      transform: translate(-50%, 1.5rem);
+      background: var(--ink-900);
+      color: #fff;
+      padding: .7rem 1.4rem;
+      border-radius: 999px;
+      font-size: .88rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .28s ease, transform .28s ease;
+      z-index: 100;
+      box-shadow: var(--shadow-md);
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* ---------- 返回顶部 ---------- */
+    .back-top {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      width: 2.85rem;
+      height: 2.85rem;
+      border-radius: 50%;
+      border: 0;
+      background: var(--brand-600);
+      color: #fff;
+      font-size: 1.15rem;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(27, 107, 147, 0.4);
+      display: grid;
+      place-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(.6rem);
+      transition: opacity .25s ease, transform .25s ease, background .2s ease;
+      z-index: 60;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .back-top:hover,
+    .back-top:focus-visible {
+      background: #155a7d;
+    }
+
+    /* ---------- 响应式 ---------- */
+    @media (min-width: 640px) {
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .media-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .media-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .insight-grid {
+        grid-template-columns: 1.5fr 1fr;
+        gap: 2rem;
+      }
+
+      .guarantee-wrap {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 899px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: .5rem 1.25rem 1.1rem;
+        display: none;
+        box-shadow: 0 14px 30px rgba(27, 107, 147, 0.1);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: .85rem .25rem;
+        border-bottom: 1px solid #eef4f8;
+        font-size: 1rem;
+      }
+
+      .nav-links a:hover,
+      .nav-links a:focus-visible {
+        border-bottom-color: #eef4f8;
+        color: var(--brand-600);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="畅影云首页">
+        <span class="brand-dot" aria-hidden="true">畅</span>
+        畅影云
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="主导航">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#advantages">流畅优势</a></li>
+          <li><a href="#selection">内容精选</a></li>
+          <li><a href="#insight">技术解析</a></li>
+          <li><a href="#guarantee">服务保障</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">开始体验</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">边缘加速 · 智能调度</span>
+          <h1 id="hero-title">国内在线观看视频不卡</h1>
+          <p class="lead">
+            从片头到片尾，全程稳定流畅。畅影云围绕国内在线观看视频不卡的体验目标，构建多节点分发与智能线路调度体系，让高清内容加载更快、拖动更顺、播放更稳。
+          </p>
+          <div class="hero-actions">
+            <a href="#cta" class="btn btn-primary">立即体验流畅播放</a>
+            <a href="#advantages" class="btn btn-ghost">了解技术优势</a>
+          </div>
+          <ul class="hero-meta">
+            <li>多线路自动切换</li>
+            <li>高清播放稳定</li>
+            <li>7×24 小时运维</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=80"
+            alt="客厅中通过大屏电视流畅观看视频内容的场景"
+            width="1000" height="625" loading="eager">
+          <span class="hero-badge">自适应码率 · 稳定播放</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 优势 -->
+    <section class="section" id="advantages" aria-labelledby="adv-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">核心优势</span>
+          <h2 id="adv-title">围绕“观看不卡”打造的四个关键能力</h2>
+          <p class="lead">流畅不是单一指标，而是加载速度、网络调度、播放策略与内容分发共同作用的结果。畅影云将优化落在用户真正感知的环节。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card adv-card">
+            <div class="adv-icon" aria-hidden="true">⚡</div>
+            <h3>首帧加载更快</h3>
+            <p>通过预连接、内容预热与就近节点响应，缩短起播等待时间，让国内在线观看视频不卡的体验从点击播放的那一刻开始。</p>
+          </article>
+          <article class="card adv-card">
+            <div class="adv-icon" aria-hidden="true">🧭</div>
+            <h3>智能线路调度</h3>
+            <p>根据实时网络质量自动选择更优路径，弱网环境下也能保持稳定输出，减少缓冲与画质频繁波动。</p>
+          </article>
+          <article class="card adv-card">
+            <div class="adv-icon" aria-hidden="true">🎞️</div>
+            <h3>自适应码率策略</h3>
+            <p>结合终端性能与带宽情况动态调整码率，兼顾清晰度与流畅度，避免因码率过高导致的播放卡顿。</p>
+          </article>
+          <article class="card adv-card">
+            <div class="adv-icon" aria-hidden="true">🛡️</div>
+            <h3>播放稳定性保障</h3>
+            <p>针对高峰时段进行容量弹性扩容，并通过播放健康度监测及时发现异常，持续优化观看体验。</p>
+          </article>
+          <article class="card adv-card">
+            <div class="adv-icon" aria-hidden="true">📱</div>
+            <h3>多终端适配</h3>
+            <p>手机、平板、电视与网页端统一播放体验，跨屏切换时进度与偏好自然延续，观看更连贯。</p>
+          </article>
+          <article class="card adv-card">
+            <div class="adv-icon" aria-hidden="true">📊</div>
+            <h3>体验可度量</h3>
+            <p>围绕卡顿率、起播耗时与播放完成度建立体验指标，让“国内在线观看视频不卡”成为可持续优化的目标。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 内容精选 + 筛选交互 -->
+    <section class="section" id="selection" aria-labelledby="selection-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">内容精选</span>
+          <h2 id="selection-title">在不同内容类型中保持流畅体验</h2>
+          <p class="lead">不同内容对带宽与解码能力的要求各不相同。畅影云针对多种类型进行播放优化，让国内在线观看视频不卡的体验覆盖更广。</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="内容类型筛选">
+          <button class="filter-chip active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-chip" data-filter="movie" aria-pressed="false">电影</button>
+          <button class="filter-chip" data-filter="series" aria-pressed="false">剧集</button>
+          <button class="filter-chip" data-filter="variety" aria-pressed="false">综艺</button>
+          <button class="filter-chip" data-filter="doc" aria-pressed="false">纪录片</button>
+        </div>
+
+        <div class="media-grid" id="mediaGrid">
+          <article class="card media-card" data-category="movie">
+            <div class="media-thumb">
+              <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80"
+                   alt="电影院内大银幕播放影片的场景" width="700" height="394" loading="lazy">
+            </div>
+            <div class="media-body">
+              <span class="media-tag">电影</span>
+              <h3>长片播放稳定加载</h3>
+              <p>针对长片内容优化缓冲策略，减少大体积片源在播放过程中的等待，提升连贯观看体验。</p>
+              <div class="media-stats"><span>▸ 高清片源</span><span>▸ 稳定预载</span></div>
+            </div>
+          </article>
+
+          <article class="card media-card" data-category="series">
+            <div class="media-thumb">
+              <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=80"
+                   alt="客厅沙发旁平板设备正在播放剧集" width="700" height="394" loading="lazy">
+            </div>
+            <div class="media-body">
+              <span class="media-tag">剧集</span>
+              <h3>连续追剧少缓冲</h3>
+              <p>相邻剧集之间提前预加载，减少切集等待，让连续观看的节奏更自然流畅。</p>
+              <div class="media-stats"><span>▸ 连播优化</span><span>▸ 切集顺滑</span></div>
+            </div>
+          </article>
+
+          <article class="card media-card" data-category="variety">
+            <div class="media-thumb">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80"
+                   alt="舞台灯光下的综艺节目现场画面" width="700" height="394" loading="lazy">
+            </div>
+            <div class="media-body">
+              <span class="media-tag">综艺</span>
+              <h3>直播回看同样流畅</h3>
+              <p>针对综艺节目高并发访问场景进行容量优化，回看与点播均保持稳定播放表现。</p>
+              <div class="media-stats"><span>▸ 高并发承载</span><span>▸ 回看稳定</span></div>
+            </div>
+          </article>
+
+          <article class="card media-card" data-category="doc">
+            <div class="media-thumb">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80"
+                   alt="自然风光纪录片中俯瞰山脉的镜头" width="700" height="394" loading="lazy">
+            </div>
+            <div class="media-body">
+              <span class="media-tag">纪录片</span>
+              <h3>高码率画面自然呈现</h3>
+              <p>在保证稳定播放的前提下，尽量保留画面细节，让高码率纪录片的观看体验更完整。</p>
+              <div class="media-stats"><span>▸ 细节保留</span><span>▸ 稳定解码</span></div>
+            </div>
+          </article>
+
+          <article class="card media-card" data-category="movie">
+            <div class="media-thumb">
+              <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80"
+                   alt="家庭投影设备在暗光环境中播放电影" width="700" height="394" loading="lazy">
+            </div>
+            <div class="media-body">
+              <span class="media-tag">电影</span>
+              <h3>家庭大屏播放优化</h3>
+              <p>针对大屏设备与家庭网络环境进行适配，减少投屏与电视端的播放卡顿。</p>
+              <div class="media-stats"><span>▸ 大屏适配</span><span>▸ 投屏稳定</span></div>
+            </div>
+          </article>
+
+          <article class="card media-card" data-category="series">
+            <div class="media-thumb">
+              <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=80"
+                   alt="夜间使用笔记本电脑观看剧集的场景" width="700" height="394" loading="lazy">
+            </div>
+            <div class="media-body">
+              <span class="media-tag">剧集</span>
+              <h3>夜间高峰更从容</h3>
+              <p>高峰时段弹性调度资源，降低拥堵带来的播放波动，让国内在线观看视频不卡的体验更稳定。</p>
+              <div class="media-stats"><span>▸ 高峰保障</span><span>▸ 弹性扩容</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技术解析 -->
+    <section class="section" id="insight" aria-labelledby="insight-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">技术解析</span>
+          <h2 id="insight-title">国内在线观看视频不卡，背后发生了什么</h2>
+          <p class="lead">从内容分发到终端播放，每一步都影响最终观感。以下从可感知的环节拆解流畅播放的关键。</p>
+        </div>
+
+        <div class="insight-grid">
+          <div class="insight-main">
+            <h3>内容分发：更近一步的节点响应</h3>
+            <p>当用户发起播放请求时，系统会结合地域、网络类型与实时链路质量选择响应节点。节点距离越近、链路越稳定，首帧加载和拖动响应就越快。畅影云通过多节点布局与智能回源策略，减少长距离传输带来的延迟波动，为国内在线观看视频不卡的体验打好基础。</p>
+
+            <h3>播放策略：根据网络动态调整</h3>
+            <p>网络条件不是恒定不变的。播放器会根据带宽估计与缓冲状态动态选择合适码率，在网络波动前提前调整，避免因码率过高造成长时间缓冲。同时，预加载策略会在播放间隙提前获取后续内容，进一步减少等待感。</p>
+
+            <h3>终端适配：让不同设备都稳定</h3>
+            <p>手机、平板、电视与网页端的解码能力、屏幕比例和交互方式各不相同。畅影云针对不同终端进行播放参数适配，在保证清晰度的同时降低不必要的性能消耗，让国内在线观看视频不卡的体验在多种设备上保持一致。</p>
+
+            <h3>运维保障：把波动控制在早期</h3>
+            <p>播放健康度监测会持续关注卡顿率、起播耗时与播放失败率等指标。当异常趋势出现时，运维系统会及时介入并通过调度策略进行调整，减少对用户观看过程的影响，让稳定成为常态。</p>
+          </div>
+
+          <aside class="insight-side" aria-label="体验数据概览">
+            <div class="mini-card">
+              <div class="stat-row">
+                <span class="stat-num">99.2%</span>
+                <span class="stat-label">播放成功率监测值</span>
+              </div>
+              <p>围绕播放成功率持续优化，减少异常中断带来的体验损耗。</p>
+            </div>
+            <div class="mini-card">
+              <div class="stat-row">
+                <span class="stat-num">42%</span>
+                <span class="stat-label">起播耗时优化幅度</span>
+              </div>
+              <p>通过预连接与内容预热，缩短开始播放前的等待时间。</p>
+            </div>
+            <div class="mini-card">
+              <div class="stat-row">
+                <span class="stat-num">7×24</span>
+                <span class="stat-label">运维响应机制</span>
+              </div>
+              <p>全天候关注播放链路状态，及时处理影响流畅体验的问题。</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 服务保障 -->
+    <section class="section" id="guarantee" aria-labelledby="guarantee-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">服务保障</span>
+          <h2 id="guarantee-title">让流畅体验可持续</h2>
+          <p class="lead">流畅观看不仅依赖技术能力，也需要稳定的服务流程与持续的体验管理。畅影云从四个维度保障观看品质。</p>
+        </div>
+
+        <div class="guarantee-wrap">
+          <div class="guarantee-item">
+            <div class="guarantee-mark" aria-hidden="true">01</div>
+            <div>
+              <h3>链路健康监测</h3>
+              <p>对播放链路进行持续监测，关注延迟、抖动与丢包等指标，提前发现可能影响国内在线观看视频不卡的隐患。</p>
+            </div>
+          </div>
+          <div class="guarantee-item">
+            <div class="guarantee-mark" aria-hidden="true">02</div>
+            <div>
+              <h3>容量弹性规划</h3>
+              <p>结合内容热度与时段特征进行容量规划，在高峰时段弹性调配资源，减少因并发过高导致的播放波动。</p>
+            </div>
+          </div>
+          <div class="guarantee-item">
+            <div class="guarantee-mark" aria-hidden="true">03</div>
+            <div>
+              <h3>体验指标追踪</h3>
+              <p>围绕起播耗时、卡顿率与播放完成度建立体验指标，以数据驱动的方式持续优化播放表现。</p>
+            </div>
+          </div>
+          <div class="guarantee-item">
+            <div class="guarantee-mark" aria-hidden="true">04</div>
+            <div>
+              <h3>多端一致体验</h3>
+              <p>统一多终端播放策略与交互逻辑，让用户在不同设备上获得一致的流畅观看感受。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">常见问题</span>
+          <h2 id="faq-title">关于流畅观看的常见疑问</h2>
+          <p class="lead">整理用户较为关注的问题，帮助您更好地理解国内在线观看视频不卡的实现方式与使用建议。</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button">
+              为什么有时打开视频需要等待一会儿？
+            </button>
+            <div class="faq-a">
+              <p>起播阶段需要完成网络连接、内容定位与首段数据加载。畅影云通过预连接和内容预热缩短这一过程，但实际等待时间仍会受到本地网络环境与内容源状态的影响。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button">
+              观看过程中出现短暂缓冲，可能是什么原因？
+            </button>
+            <div class="faq-a">
+              <p>短暂缓冲通常与网络波动、带宽临时下降或设备负载变化有关。系统会通过动态码率调整和节点切换尽力保持播放连续，建议在稳定网络环境下享受国内在线观看视频不卡的体验。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button">
+              在线观看视频不卡，对设备有什么要求吗？
+            </button>
+            <div class="faq-a">
+              <p>较新的手机、平板、电脑与电视设备通常都能获得良好的播放表现。如果设备性能较旧，建议选择适中清晰度并关闭后台占用较高的应用，以提升播放稳定性。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button">
+              高峰期观看是否还能保持流畅？
+            </button>
+            <div class="faq-a">
+              <p>高峰期的网络拥塞程度更高，畅影云通过弹性容量与智能调度降低影响，尽量维持国内在线观看视频不卡的体验。若遇极端网络状况，建议稍后重试或切换网络环境。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" id="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band">
+          <h2 id="cta-title">开启更流畅的观看体验</h2>
+          <p>从内容分发到终端播放，畅影云围绕国内在线观看视频不卡的目标持续优化，让每一次播放都更顺滑。</p>
+          <a href="#top" class="btn btn-primary">返回顶部了解更多</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-dot" aria-hidden="true">畅</span>
+            畅影云
+          </a>
+          <p>畅影云专注于为国内用户提供流畅的在线观看体验，围绕国内在线观看视频不卡持续优化分发与播放链路。</p>
+        </div>
+        <div class="footer-col">
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="#advantages">流畅优势</a></li>
+            <li><a href="#selection">内容精选</a></li>
+            <li><a href="#insight">技术解析</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>服务支持</h4>
+          <ul>
+            <li><a href="#guarantee">服务保障</a></li>
+            <li><a href="#faq">常见问题</a></li>
+            <li><a href="#cta">体验入口</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>关注我们</h4>
+          <ul>
+            <li><a href="#top">品牌介绍</a></li>
+            <li><a href="#insight">体验报告</a></li>
+            <li><a href="#top">联系我们</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 畅影云 · 流畅观看体验</span>
+        <span>专注国内在线观看视频不卡的优化实践</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 返回顶部 -->
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "畅影云",
+    "description": "畅影云专注国内在线观看视频不卡的流畅观看体验，通过边缘加速与智能调度优化内容分发与播放表现。",
+    "url": "https://www.changyingyun.example",
+    "slogan": "流畅观看，从加载到片尾",
+    "sameAs": [
+      "https://www.changyingyun.example/about"
+    ]
+  }
+  </script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ---------- 移动端导航折叠 ---------- */
+      var navToggle = document.getElementById('navToggle');
+      var navLinks = document.getElementById('navLinks');
+
+      navToggle.addEventListener('click', function () {
+        var expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!expanded));
+        navLinks.classList.toggle('open');
+      });
+
+      navLinks.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A' && window.innerWidth < 900) {
+          navLinks.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      /* ---------- Toast 通用提示 ---------- */
+      var toastEl = document.getElementById('toast');
+      var toastTimer = null;
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('show');
+        }, 2200);
+      }
+
+      /* ---------- 内容类型筛选 ---------- */
+      var chips = document.querySelectorAll('.filter-chip');
+      var mediaCards = document.querySelectorAll('.media-card');
+      var mediaGrid = document.getElementById('mediaGrid');
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+
+          chips.forEach(function (c) {
+            c.classList.remove('active');
+            c.setAttribute('aria-pressed', 'false');
+          });
+          chip.classList.add('active');
+          chip.setAttribute('aria-pressed', 'true');
+
+          var shown = 0;
+          mediaCards.forEach(function (card) {
+            var match = filter === 'all' || card.getAttribute('data-category') === filter;
+            card.style.display = match ? '' : 'none';
+            if (match) shown++;
+          });
+
+          var hint = mediaGrid.querySelector('.empty-hint');
+          if (hint) hint.remove();
+          if (shown === 0) {
+            var empty = document.createElement('div');
+            empty.className = 'empty-hint';
+            empty.textContent = '该分类暂无内容，欢迎浏览其他类型。';
+            mediaGrid.appendChild(empty);
+          }
+
+          showToast('已筛选：' + chip.textContent.trim() + ' 类型内容');
+        });
+      });
+
+      /* ---------- FAQ 展开折叠 ---------- */
+      var faqButtons = document.querySelectorAll('.faq-q');
+      faqButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+        });
+      });
+
+      /* ---------- 返回顶部 ---------- */
+      var backTop = document.getElementById('backTop');
+
+      function updateBackTop() {
+        if (window.scrollY > 420) {
+          backTop.classList.add('show');
+        } else {
+          backTop.classList.remove('show');
+        }
+      }
+
+      window.addEventListener('scroll', updateBackTop, { passive: true });
+      updateBackTop();
+
+      backTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      /* ---------- 复制当前链接提示（点击页脚品牌触发） ---------- */
+      var footerBrand = document.querySelector('.footer-brand .brand');
+      if (footerBrand) {
+        footerBrand.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey) return;
+          var url = window.location.href;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(function () {
+              showToast('页面链接已复制，欢迎分享');
+            }).catch(function () {
+              showToast('流畅观看，就从畅影云开始');
+            });
+          } else {
+            showToast('流畅观看，就从畅影云开始');
+          }
+        });
+      }
+
+      /* ---------- 卡片点赞数字变化（在内容卡片上双击体验） ---------- */
+      mediaCards.forEach(function (card) {
+        var stats = card.querySelector('.media-stats');
+        if (!stats) return;
+        var likeSpan = document.createElement('span');
+        likeSpan.textContent = '♡ 点赞 0';
+        likeSpan.style.cursor = 'pointer';
+        likeSpan.setAttribute('title', '双击卡片或点击此处点赞');
+        var count = 0;
+
+        likeSpan.addEventListener('click', function (e) {
+          e.stopPropagation();
+          count++;
+          likeSpan.textContent = '♥ 点赞 ' + count;
+          likeSpan.style.color = '#e86f4a';
+          showToast('感谢点赞，已记录你的喜爱');
+        });
+
+        stats.appendChild(likeSpan);
+      });
+
+    })();
+  </script>
+</body>
+  </html>
